@@ -4,7 +4,22 @@
       "Bash(python -c \"import subprocess; result = subprocess.run\\([''python'', ''-c'', ''import sys; print\\(sys.version\\)''], capture_output=True, text=True\\); print\\(result.stdout\\)\")",
       "Bash(python -c \"import PyPDF2; print\\(''PyPDF2 available''\\)\")",
       "Bash(python -c \"import pypdf; print\\(''pypdf available''\\)\")",
-      "Bash(python -c \"import pdfplumber; print\\(''pdfplumber available''\\)\")"
+      "Bash(python -c \"import pdfplumber; print\\(''pdfplumber available''\\)\")",
+      "Bash(grep -E \"\\\\.\\(md|json|yaml\\)$\")",
+      "Bash(npm install -g md-to-pdf)",
+      "Bash(npm list -g md-to-pdf)",
+      "Bash(cd \"C:/Users/Mspag/OneDrive/Desktop/docs-builder\" && md-to-pdf .*)",
+      "Bash(md-to-pdf \"outputs/SEQ-BI-ProductCodeCrossRef-2026-03-28.md\")",
+      "Bash(md-to-pdf --help)",
+      "Bash(mmdc --version)",
+      "Bash(npx @mermaid-js/mermaid-cli --version)",
+      "Bash(md-to-pdf --version)",
+      "Bash(npm --version)",
+      "Read(//c/Users/Mspag/**)",
+      "Bash(md-to-pdf:*)",
+      "Bash(node .claude/md-to-pdf/md-to-pdf-mermaid.js \"outputs/SEQ-BI-ProductCodeCrossRef-2026-03-28.md\")",
+      "Bash(curl -s --max-time 5 \"https://cdn.jsdelivr.net/npm/mermaid@9/dist/mermaid.min.js\")",
+      "Bash(npm install:*)"
     ]
   }
 }
