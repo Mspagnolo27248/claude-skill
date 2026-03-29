@@ -19,7 +19,8 @@
       "Bash(md-to-pdf:*)",
       "Bash(node .claude/md-to-pdf/md-to-pdf-mermaid.js \"outputs/SEQ-BI-ProductCodeCrossRef-2026-03-28.md\")",
       "Bash(curl -s --max-time 5 \"https://cdn.jsdelivr.net/npm/mermaid@9/dist/mermaid.min.js\")",
-      "Bash(npm install:*)"
+      "Bash(npm install:*)",
+      "Bash(node .claude/md-to-pdf/md-to-pdf-mermaid.js \"outputs/SEQ-BI-ProductCodeCrossRef-2026-03-29.md\")"
     ]
   }
 }

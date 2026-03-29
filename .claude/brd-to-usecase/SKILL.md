@@ -70,6 +70,13 @@ After ingesting, identify:
 > **Legacy stripping rule**: Remove any reference to AS/400, iSeries, RPG, subfiles, F-keys,
 > option codes, green-screen layout, or legacy UI idioms. Replace with neutral UI language:
 > "screen", "form", "grid", "dropdown", "button", "toggle", "field". Do NOT remove table/field names.
+>
+> **Mode terminology**: Replace all references to legacy "Maintenance mode (MNT)" and "Inquiry mode (INQ)"
+> with permission/access language. Examples:
+> - "logged in with Billing module access in Maintenance mode (MNT)" → "has edit access to the Billing module"
+> - "Inquiry mode (INQ) restricts" → "Read-only access restricts"
+> - Use "edit access" / "write access" for MNT, and "read-only access" / "view-only access" for INQ.
+> Never output "MNT", "INQ", "Maintenance mode", or "Inquiry mode" in the use case.
 
 ### Step 2: User Interface Assumptions
 
@@ -156,7 +163,7 @@ even if the BRD described a simpler legacy flow. The new UI IS the spec; legacy 
 ## Common Pitfalls to Avoid
 
 - **Don't invent table/field names** — if the BRD doesn't specify, write `[DB MAPPING TBD]`
-- **Don't describe legacy UI** — no mention of F3/F12 keys, option 1/2/3, subfile paging
+- **Don't describe legacy UI** — no mention of F3/F12 keys, option 1/2/3, subfile paging, or legacy modes (MNT/INQ)
 - **Don't collapse screens** — if the BRD describes two logical views (a grid and a form), keep them as separate screens even if legacy system showed them on one panel
 - **Don't write an Alternative Path for every field validation** — field-level constraints (Y/N flags, numeric ranges, allowed value sets) belong in the Data Mappings Rules/Notes column or the Business Rules table, not as scenario paths. A bloated Alternative Path list obscures the actual workflow branches.
 - **Don't duplicate validations** — each validation appears in exactly one place: Data Mappings Rules/Notes (primitive constraint), Business Rules table (cross-entity or formula), or Alternative Path (workflow branch). Never put the same rule in two places.

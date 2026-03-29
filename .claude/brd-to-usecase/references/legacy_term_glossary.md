@@ -38,6 +38,10 @@ modern equivalent on the right. Never include legacy terms in the output use cas
 | Position to | Search / filter |
 | Inquiry screen | Read-only view / detail screen |
 | Maintenance screen | Edit form |
+| Maintenance mode (MNT) | Edit access / write access (e.g., "User has edit access to the [Module] module") |
+| Inquiry mode (INQ) | Read-only access / view-only access (e.g., "Read-only access restricts edit operations") |
+| MNT mode | Edit access |
+| INQ mode | Read-only access |
 | Work-with screen | List/grid management screen |
 | Page header | Screen header / toolbar |
 | Indicator *IN50, *IN51 | Conditional field visibility / field enable state |
